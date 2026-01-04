@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  height: 100%;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  scroll-margin-top: 80px;
+}
